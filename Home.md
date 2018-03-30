@@ -29,7 +29,7 @@ delay(200);
 car_stop();
 }
 `
-we use ultra sonic sensor to calculate the distance as a wave intevral timing (we try it practical with convert time to distance ) and save the time in intevral variable.
+we use ultra sonic sensor to calculate the distance as a wave intevral timing (we try it practical with out convert time to distance ) and save the time in intevral variable.
 when the condition is true we use `
 car_backward();
 delay(20);  
